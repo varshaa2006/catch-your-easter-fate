@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Catch Your Easter Fate 🐣✨</title>
+  <meta name="description" content="Play, discover, and reveal what Easter has in store for you.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <!-- BACKGROUND ANIMATION LAYER -->
+  <div class="bg-particles" id="bg-particles"></div>
+
+  <!-- LANDING SCREEN -->
+  <section id="landing-screen" class="screen active">
+    <div class="glass-container text-center">
+      <h1 class="glowing-title">Catch Your Easter Fate 🐣✨</h1>
+      <p class="subtitle">Play, discover, and reveal what Easter has in store for you.</p>
+      <button id="start-btn" class="primary-btn">Start Game</button>
+    </div>
+  </section>
+
+  <!-- GAME SCREEN -->
+  <section id="game-screen" class="screen">
+    <div class="hud glass-panel">
+      <div class="timer">Time: <span id="time-left">30</span>s</div>
+      <div class="score">Score: <span id="current-score">0</span></div>
+      <button id="toggle-sound" class="icon-btn">🔊</button>
+    </div>
+    <div id="game-area">
+      <!-- EGGS WILL FALL HERE -->
+      <div id="basket">🧺</div>
+    </div>
+  </section>
+
+  <!-- RESULT SCREEN -->
+  <section id="result-screen" class="screen">
+    <div class="dramatic-overlay"></div>
+    <div class="result-container glass-container text-center">
+      <div id="analyzing-state" class="state-active">
+        <h2 class="pulsing-text">Analyzing your Easter energy...</h2>
+        <div class="egg-cracking-anim" id="cracking-egg">🥚</div>
+      </div>
+      
+      <div id="final-results" class="state-hidden">
+        <div id="special-message" class="golden-text hidden">✨ You unlocked a rare Easter fate ✨</div>
+        <h2 id="personality-type" class="glowing-title small">...</h2>
+        <p id="prediction-text" class="prediction">...</p>
+        <p id="easter-message" class="message">...</p>
+        
+        <div class="action-buttons">
+          <button id="play-again-btn" class="secondary-btn">Play Again</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <script type="module" src="./main.js"></script>
+</body>
+</html>
